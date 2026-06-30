@@ -1,8 +1,8 @@
 # Ujian Akhir Semester Pemrograman Mobile2 Project HOPPENOTE
 
  - **Nama : Muhammad Ridho Hafiedz**
- - **Nim : 312410691**
- - **Kelas : I241A**
+ - **Nim : 312410195**
+ - **Kelas : I241B**
  - **Mata Kuliah : Pemrograman Mobile 2**
  - **Dosen Pengampu : Donny Maulana, S.Kom., M.M.S.I**
 
